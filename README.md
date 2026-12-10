@@ -4,7 +4,7 @@ An analog synth voice for a drum machine, built from discrete op-amps and transi
 
 Circuits were simulated in LTspice, built on a breadboard, and measured with an Analog Discovery 3.
 
-*Team project with Joe Petrarca, RPI, Fall 2026.*
+*Project for Electric Circuits (ECSE 2010) Fall 2026.*
 
 <img src="media/breadboard.jpg" width="420" alt="Breadboard build of the synth voice">
 
@@ -41,7 +41,7 @@ A gate edge is turned into a ~1 ms trigger pulse. The trigger fires two envelope
 
 ## 3. KHN State-Variable Filter
 
-Three op-amps (a summer and two integrators) produce HP, BP, and LP outputs at once, centered at about 1 kHz. Q is set by a single resistor ratio without moving the center frequency.
+Three op-amps (a summer and two integrators) produce HP, BP, and LP outputs at once, centered at about 1 kHz. Goes in between the VCO and VCA.
 
 <img src="media/khn_schematic.png" width="500" alt="KiCad schematic of the KHN filter">
 
@@ -55,10 +55,3 @@ Three op-amps (a summer and two integrators) produce HP, BP, and LP outputs at o
 
 - **LTspice:** open any `.asc` file. The op-amp, comparator, and MOSFET models (`AD8561`, `OP484`, `ZVN2110A`) sit next to the schematics that use them.
 - **KiCad:** open `03-schematics/BS-1000.kicad_pro` (KiCad 10).
-
-## Contributions
-
-- **Darwin DeSilva:** component selection and testing, breadboard build, Bode measurements, troubleshooting.
-- **Joe Petrarca:** filter analysis, KiCad schematics and SPICE simulation, filter-to-voice integration.
-
-SPICE models from Analog Devices (AD8561, OP484) and Diodes Inc. (ZVN2110A).
