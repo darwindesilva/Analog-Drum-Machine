@@ -4,7 +4,7 @@ An analog synth voice for a drum machine, built from discrete op-amps and transi
 
 Circuits were simulated in LTspice, built on a breadboard, and measured with an Analog Discovery 3.
 
-*Project for Electric Circuits (ECSE 2010) Fall 2026.*
+*Team project with Joseph Petrarca for Electric Circuits (ECSE 2010) Fall 2026.*
 
 <img src="media/breadboard.jpg" width="420" alt="Breadboard build of the synth voice">
 
