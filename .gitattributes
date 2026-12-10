@@ -1,0 +1,5 @@
+# Keep SPICE model/plot files out of the language stats
+*.cir linguist-detectable=false
+*.lib linguist-detectable=false
+*.asy linguist-detectable=false
+*.plt linguist-detectable=false
