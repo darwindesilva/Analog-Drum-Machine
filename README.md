@@ -17,9 +17,14 @@ Each stage was hand-calculated, simulated in LTspice, built on a breadboard, and
 | Folder | Tool | What's inside |
 | --- | --- | --- |
 | [`01-vco/`](01-vco) | LTspice | Triangle-core VCO and its building-block tests |
+<<<<<<< HEAD
 | [`02-vca-kick/`](02-vca-kick) | LTspice | Envelopes, transistor VCA, and the full playable voice |
 | [`03-schematics/`](03-schematics) | KiCad | KHN filter board and voice board schematics |
 | [`media/`](media) | — | Schematics, simulation plots, and bench measurements |
+=======
+| [`02-vca-kick/`](02-vca-kick) | LTspice | VCA, combined VCO + VCA, and a 909-style bass drum circuit |
+| [`03-schematics/`](03-schematics) | KiCad | Voice board and filter board schematics |
+>>>>>>> d6a7388e64b4d640b834a808d69b2ea9ec876193
 
 ## 1. VCO
 
@@ -51,9 +56,15 @@ A gate edge is differentiated into a ~1 ms trigger. The trigger fires two first-
 
 | File | Description |
 | --- | --- |
+<<<<<<< HEAD
 | `909_bass_replica.asc` | Full voice: gate trigger, decay and pitch envelopes, VCO, sine shaper, transistor VCA, 3.5 mm line out |
 | `vca_prototype.asc` | Standalone transistor VCA |
 | `vco_vca.asc` | VCO feeding the VCA |
+=======
+| `vca_prototype.asc` | Standalone VCA: `CV` sets the gain on `Vin` |
+| `vco_vca.asc` | VCO feeding the VCA |
+| `909_bass_replica.asc` | Trigger-driven bass drum circuit modeled on the TR-909 kick |
+>>>>>>> d6a7388e64b4d640b834a808d69b2ea9ec876193
 
 ## 3. KHN State-Variable Filter
 
@@ -88,6 +99,7 @@ Three op-amps (two integrators and a summer) give HP, BP, and LP outputs at once
 | `Voice_Board.kicad_sch` | VCO and VCA |
 | `BS-1000.kicad_sch` | Top-level project sheet |
 
+<<<<<<< HEAD
 ## Opening the Files
 
 - **LTspice:** open any `.asc` file. The op-amp, comparator, and MOSFET models (`AD8561`, `OP484`, `ZVN2110A`) sit next to the schematics that use them.
@@ -99,3 +111,32 @@ Three op-amps (two integrators and a summer) give HP, BP, and LP outputs at once
 - **Joe Petrarca:** KHN filter and CV smoother analysis, KiCad schematics and SPICE simulation, integration of the filter with the voice board.
 
 SPICE models from Analog Devices (AD8561, OP484) and Diodes Inc. (ZVN2110A).
+=======
+## Results
+
+### Breadboard Build
+
+<img src="media/breadboard.jpg" width="600" alt="Breadboard build of the synth voice">
+
+### VCO Output
+
+| Simulation (LTspice) | Measured (oscilloscope) |
+| --- | --- |
+| <img src="media/vco_sim.png" width="400"> | <img src="media/vco_scope.png" width="400"> |
+
+*Triangle output at CV = X V. Caption: what this shows, e.g. frequency and amplitude.*
+
+### Filter Response
+
+<img src="media/filter_bode.png" width="600" alt="Bode plot of the KHN filter">
+
+*Low-pass / band-pass / high-pass response with cutoff ≈ X Hz.*
+
+
+
+
+## Opening the Files
+
+- **LTspice:** open any `.asc` file. The op-amp and MOSFET models (`AD8561`, `OP484`, `ZVN2110A`) sit next to the schematics that use them.
+- **KiCad:** open `03-schematics/BS-1000.kicad_pro` (KiCad 10).
+>>>>>>> d6a7388e64b4d640b834a808d69b2ea9ec876193
