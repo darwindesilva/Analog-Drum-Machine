@@ -1,0 +1,112 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "8f911b66-3ab8-4a57-97df-d943913f9846")
+	(paper "A4")
+	(title_block
+		(title "BS-1000")
+		(date "2026-12-01")
+		(rev "A")
+		(comment 1 "Joseph Petrarca")
+	)
+	(lib_symbols)
+	(sheet
+		(at 177.8 59.69)
+		(size 44.45 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "69e0da75-5606-44aa-b4e7-48fe60cd9a36")
+		(property "Sheetname" "Filter_Board"
+			(at 177.8 58.9784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "filter_board.kicad_sch"
+			(at 177.8 95.8346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BS-1000"
+				(path "/8f911b66-3ab8-4a57-97df-d943913f9846"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 69.85 58.42)
+		(size 48.26 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d81d4e26-dc05-4dd8-a7f4-30576387bd9f")
+		(property "Sheetname" "Voice_Board"
+			(at 69.85 57.7084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Voice_Board.kicad_sch"
+			(at 69.85 94.5646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BS-1000"
+				(path "/8f911b66-3ab8-4a57-97df-d943913f9846"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
